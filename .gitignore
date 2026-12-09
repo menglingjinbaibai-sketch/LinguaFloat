@@ -1,0 +1,13 @@
+# Build artifacts
+bin/
+obj/
+release/
+installer/staging/
+*.exe
+*.pdb
+*.dll
+*.lnk
+*.user
+*.suo
+.vs/
+.vscode/

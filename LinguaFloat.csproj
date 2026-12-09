@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows10.0.19041.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>assets\LinguaFloat.ico</ApplicationIcon>
+    <AssemblyName>LinguaFloat</AssemblyName>
+    <RootNamespace>LinguaFloat</RootNamespace>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Version>1.2.0</Version>
+    <AssemblyVersion>1.2.0.0</AssemblyVersion>
+    <FileVersion>1.2.0.0</FileVersion>
+    <Product>LinguaFloat 实时屏幕原位翻译</Product>
+    <Company>LinguaFloat Studio</Company>
+    <Authors>LinguaFloat Studio</Authors>
+    <Description>LinguaFloat — Windows 屏幕原位悬浮翻译助手</Description>
+    <Copyright>Copyright © 2026 LinguaFloat Studio</Copyright>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="assets\LinguaFloat.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+  </ItemGroup>
+
+</Project>
